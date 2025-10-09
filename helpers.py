@@ -40,3 +40,14 @@ def display_outliers(dataframe):
 
     plt.tight_layout()
     plt.show()
+
+
+def display_correlation(df):
+    """
+    Display a heatmap of the correlation matrix for the dataframe.
+    """
+    plt.figure(figsize=(10, 8))
+    corr = df.corr()
+    sns.heatmap(corr, annot=True, fmt=".2f", cmap="coolwarm", square=True, cbar_kws={"shrink": .8})
+    plt.title("Correlation Matrix")
+    plt.show()
