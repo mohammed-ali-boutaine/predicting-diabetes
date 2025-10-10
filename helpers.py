@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-def display_distribution(dataframe):
+def display_distribution(dataframe) :
     """
     Display histograms with KDE for all columns in the dataframe.
     Arranges plots in a grid with 3 plots per row.
